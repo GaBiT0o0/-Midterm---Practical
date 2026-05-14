@@ -34,7 +34,7 @@ Desarrollar un sistema de autenticación seguro implementando:
 # Estructura del Proyecto
 
 ```text
-auth_api/
+MidtermPractical/
 │
 ├── main.py
 ├── database.py
